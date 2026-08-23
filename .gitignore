@@ -45,3 +45,4 @@ next-env.d.ts
 
 # analytics credentials (sensitive)
 /analytics-credentials
+ga4-service-account.json
